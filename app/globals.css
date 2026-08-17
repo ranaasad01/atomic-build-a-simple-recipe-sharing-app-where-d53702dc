@@ -1,0 +1,84 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap');
+
+:root {
+  --background: #F9F5F0;
+  --foreground: #1E1A17;
+  --card: #FFFFFF;
+  --border: #E5DDD5;
+  --muted-foreground: #7A6A5A;
+  --primary: #E8603C;
+  --accent: #F4C27F;
+  --primary-hover: #D4522F;
+  --shadow-sm: 0 1px 3px 0 rgba(45, 30, 20, 0.06);
+  --shadow-md: 0 2px 12px 0 rgba(45, 30, 20, 0.08);
+  --shadow-lg: 0 8px 32px 0 rgba(45, 30, 20, 0.12);
+  --radius: 12px;
+  --muted: #F0EAE3;
+  --accent-foreground: #1E1A17;
+  --accent-dark: #D4A55A;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.font-display,
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Playfair Display', Georgia, serif;
+}
+
+.font-sans {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+/* Typography scale */
+.text-display {
+  font-size: 3.5rem;
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--background);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--muted-foreground);
+}
+
+/* Focus styles */
+:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+}
+
+/* Selection */
+::selection {
+  background-color: var(--accent);
+  color: var(--foreground);
+}

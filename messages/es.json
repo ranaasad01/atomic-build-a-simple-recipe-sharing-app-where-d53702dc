@@ -1,0 +1,534 @@
+{
+  "nav": {
+    "home": "Inicio",
+    "browse": "Explorar",
+    "create": "Crear Receta",
+    "profile": "Mi Perfil",
+    "login": "Iniciar Sesión",
+    "signup": "Registrarse"
+  },
+  "footer": {
+    "tagline": "Descubre y Comparte Recetas Caseras"
+  },
+  "hero": {
+    "badge": "La forma más fácil de compartir recetas",
+    "cta_primary": "Comenzar a Cocinar",
+    "cta_secondary": "Explorar Recetas",
+    "headline": "Comparte y Descubre Recetas Increíbles",
+    "social_proof": "Únete a 50K+ cocineros caseros compartiendo sus favoritas",
+    "subhead": "Guarda recetas, califica platos y conecta con amantes de la comida en todo el mundo."
+  },
+  "cta": {
+    "button_primary": "Comenzar",
+    "button_secondary": "Más información",
+    "heading": "¿Listo para compartir tus recetas?",
+    "subhead": "Únete a miles de cocineros caseros construyendo su colección.",
+    "trust_1": "50K+ recetas compartidas",
+    "trust_2": "100K+ calificaciones de la comunidad",
+    "trust_3": "Confiado por amantes de la comida"
+  },
+  "createRecipe": {
+    "addIngredient": "Agregar ingrediente",
+    "addStep": "Agregar paso",
+    "back": "Atrás",
+    "badge": "Nueva receta",
+    "basicInfo": "Información básica",
+    "basics": {
+      "categoryLabel": "Categoría",
+      "categoryPlaceholder": "Selecciona una categoría",
+      "cookTimeLabel": "Tiempo de cocción",
+      "descriptionLabel": "Descripción",
+      "descriptionPlaceholder": "Cuéntanos sobre tu receta",
+      "difficultyLabel": "Dificultad",
+      "heading": "Conceptos básicos de la receta",
+      "prepTimeLabel": "Tiempo de preparación",
+      "servingsLabel": "Porciones",
+      "titleLabel": "Nombre de la receta",
+      "titlePlaceholder": "Ingresa el nombre de la receta"
+    },
+    "cancelButton": "Cancelar",
+    "categoryLabel": "Categoría",
+    "categoryPlaceholder": "Elige categoría",
+    "categorySection": "Categoría",
+    "changePhoto": "Cambiar foto",
+    "cookTimeLabel": "Tiempo de cocción",
+    "customTagsLabel": "Etiquetas",
+    "customTagsPlaceholder": "Añadir etiquetas personalizadas",
+    "descriptionLabel": "Descripción",
+    "descriptionPlaceholder": "Describe tu receta",
+    "dietaryLabel": "Información dietética",
+    "draftEmpty": "Sin borradores aún",
+    "draftLabel": "Guardar como borrador",
+    "errors": {
+      "categoryRequired": "Por favor selecciona una categoría",
+      "descriptionRequired": "La descripción es obligatoria",
+      "imageSize": "La imagen debe ser menor de 5MB",
+      "imageType": "Solo se permiten archivos JPG y PNG",
+      "ingredientsRequired": "Añade al menos un ingrediente",
+      "stepsRequired": "Añade al menos un paso",
+      "titleRequired": "El nombre de la receta es obligatorio"
+    },
+    "heading": "Crear receta",
+    "ingredientAmount": "Cantidad",
+    "ingredientName": "Ingrediente",
+    "ingredients": {
+      "addButton": "Añadir ingrediente",
+      "amountLabel": "Cantidad",
+      "amountPlaceholder": "p. ej., 2",
+      "heading": "Ingredientes",
+      "nameLabel": "Nombre del ingrediente",
+      "namePlaceholder": "p. ej., harina",
+      "removeLabel": "Eliminar",
+      "unitLabel": "Unidad"
+    },
+    "ingredientsSection": "Ingredientes",
+    "minutesUnit": "min",
+    "photo": {
+      "dropzoneHint": "Arrastra la foto aquí o haz clic para subir",
+      "dropzoneLabel": "Haz clic para subir o arrastra y suelta",
+      "dropzoneTitle": "Añadir una foto",
+      "heading": "Foto de la receta",
+      "previewAlt": "Vista previa de la foto de la receta",
+      "removeLabel": "Eliminar"
+    },
+    "photoSection": "Foto",
+    "prepTimeLabel": "Tiempo de preparación",
+    "previewAlt": "Vista previa de la receta",
+    "publishButton": "Publicar",
+    "publishedButton": "Publicado",
+    "removePhoto": "Eliminar foto",
+    "servingsLabel": "Porciones",
+    "servingsUnit": "porciones",
+    "stepPlaceholder": "Describe este paso…",
+    "steps": {
+      "addButton": "Agregar paso",
+      "heading": "Instrucciones",
+      "placeholder": "¿Cuál es el siguiente paso?",
+      "removeLabel": "Eliminar",
+      "stepLabel": "Paso"
+    },
+    "stepsSection": "Instrucciones",
+    "subheading": "Comparte tu receta favorita con la comunidad",
+    "submit": {
+      "publish": "Publicar receta",
+      "requiredNote": "Todos los campos son obligatorios para publicar",
+      "saveDraft": "Guardar como borrador"
+    },
+    "success": {
+      "body": "Tu receta está en línea y lista para calificaciones y reseñas.",
+      "browse": "Explorar recetas",
+      "createAnother": "Crear otra",
+      "title": "¡Receta publicada!"
+    },
+    "tags": {
+      "heading": "Etiquetas"
+    },
+    "timingSection": "Tiempo",
+    "titleLabel": "Nombre de la receta",
+    "titlePlaceholder": "Dale un nombre a tu receta",
+    "unitPlaceholder": "p. ej., tazas, cucharadas",
+    "uploadAriaLabel": "Subir foto de la receta",
+    "uploadHint": "PNG, JPG hasta 10MB",
+    "uploadPrompt": "Subir una foto"
+  },
+  "featured": {
+    "eyebrow": "Tendencia ahora",
+    "heading": "Recetas más amadas",
+    "view_all": "Ver todas"
+  },
+  "features": {
+    "eyebrow": "Por qué elegirnos",
+    "heading": "Todo lo que necesitas para compartir",
+    "subhead": "Guarda, califica y descubre recetas de tu comunidad."
+  },
+  "login": {
+    "and": "Y",
+    "backHome": "← Volver al inicio",
+    "demoHint": "Prueba demo@example.com / demo123",
+    "divider": "o continúa con",
+    "emailLabel": "Correo electrónico",
+    "emailPlaceholder": "tu@example.com",
+    "errorEmpty": "Este campo es obligatorio",
+    "errorInvalid": "Por favor ingresa un correo electrónico válido",
+    "errorRequired": "El correo electrónico es obligatorio",
+    "forgotPassword": "¿Olvidaste tu contraseña?",
+    "googleButton": "Iniciar sesión con Google",
+    "heading": "Bienvenido de Vuelta",
+    "hidePassword": "Ocultar contraseña",
+    "loadingButton": "Iniciando sesión…",
+    "noAccount": "¿No tienes cuenta?",
+    "panel": {
+      "heading": "¿Por Qué Unirse?",
+      "quote": "¡Finalmente encontré un lugar para organizar todas mis recetas favoritas en un solo sitio!",
+      "quoteRole": "Sarah M., Chef Casera",
+      "stat1": "50K+ recetas",
+      "stat2": "10K+ usuarios activos",
+      "stat3": "Calificación promedio de 4.8★",
+      "subheading": "Confiado por cocineros caseros en todas partes"
+    },
+    "passwordLabel": "Contraseña",
+    "passwordPlaceholder": "••••••••",
+    "privacyLink": "Política de Privacidad",
+    "showPassword": "Mostrar contraseña",
+    "signupLink": "Registrarse",
+    "subheading": "Accede a tus recetas guardadas y reseñas",
+    "submitButton": "Iniciar Sesión",
+    "terms": {
+      "and": "Y",
+      "prefix": "Acepto la",
+      "privacyLink": "Política de Privacidad",
+      "termsLink": "Términos de Servicio"
+    },
+    "termsLink": "Términos de Servicio"
+  },
+  "recipeDetail": {
+    "aboutAuthor": "Acerca del Chef",
+    "backToRecipes": "← Todas las Recetas",
+    "by": "Por",
+    "calories": "Calorías",
+    "cook": "Tiempo de Cocción",
+    "dietaryTags": "Información Dietética",
+    "difficulty": "Dificultad",
+    "helpful": "¿Te fue útil?",
+    "ingredients": "Ingredientes",
+    "like": "Guardar Receta",
+    "liked": "Te gustó esto",
+    "prep": "Tiempo de Preparación",
+    "quickInfo": "Información Rápida",
+    "recipeCreator": "Receta de",
+    "reviewPlaceholder": "Comparte tu opinión sobre esta receta…",
+    "reviewThanks": "¡Gracias por tu reseña!",
+    "reviews": "Reseñas",
+    "reviewsTitle": "Lo que otros dicen",
+    "save": "Guardar",
+    "saveRecipe": "Guardar receta",
+    "saved": "Guardado",
+    "saves": "Guardados",
+    "servings": "Porciones",
+    "share": "Compartir",
+    "steps": "Instrucciones",
+    "submitReview": "Publicar reseña",
+    "unsave": "Eliminar",
+    "viewProfile": "Ver perfil",
+    "writeReview": "Escribir una reseña",
+    "yourRating": "Tu calificación",
+    "yourReview": "Tu reseña"
+  },
+  "recipe_card": {
+    "by": "Por",
+    "min": "Min"
+  },
+  "signup": {
+    "backHome": "Volver al inicio",
+    "decorative": {
+      "badge": "Únete a miles de cocineros caseros",
+      "communityLabel": "Comunidad",
+      "headline": "Comparte y descubre recetas",
+      "subtext": "Guarda tus favoritas, califica recetas y conecta con cocineros de todo el mundo."
+    },
+    "error": {
+      "confirmRequired": "Por favor confirma tu contraseña",
+      "emailInvalid": "Ingresa una dirección de correo válida",
+      "emailRequired": "El correo es obligatorio",
+      "nameRequired": "El nombre es obligatorio",
+      "passwordMismatch": "Las contraseñas no coinciden",
+      "passwordRequired": "La contraseña es obligatoria",
+      "passwordShort": "La contraseña debe tener al menos 8 caracteres"
+    },
+    "errors": {
+      "confirmRequired": "Por favor confirma tu contraseña",
+      "emailInvalid": "Ingresa una dirección de correo válida",
+      "emailRequired": "El correo es obligatorio",
+      "nameRequired": "El nombre es obligatorio",
+      "nameTooShort": "El nombre debe tener al menos 2 caracteres",
+      "passwordMismatch": "Las contraseñas no coinciden",
+      "passwordRequired": "La contraseña es obligatoria",
+      "passwordTooShort": "La contraseña debe tener al menos 8 caracteres"
+    },
+    "form": {
+      "confirmLabel": "Confirmar contraseña",
+      "confirmPlaceholder": "Confirma tu contraseña",
+      "divider": "o",
+      "emailLabel": "Correo electrónico",
+      "emailPlaceholder": "tu@ejemplo.com",
+      "googleButton": "Regístrate con Google",
+      "hidePassword": "Ocultar",
+      "loginLink": "Inicia sesión en su lugar",
+      "nameLabel": "Nombre completo",
+      "namePlaceholder": "Jane Doe",
+      "passwordLabel": "Contraseña",
+      "passwordPlaceholder": "Al menos 8 caracteres",
+      "passwordsMatch": "Las contraseñas no coinciden",
+      "privacyLink": "Política de privacidad",
+      "showPassword": "Mostrar contraseña",
+      "strengthPrefix": "Seguridad:",
+      "submitButton": "Crear cuenta",
+      "submitting": "Creando cuenta…",
+      "subtitle": "Únete a nuestra comunidad de cocineros caseros y amantes de la comida.",
+      "termsAnd": "y",
+      "termsLink": "Términos de servicio",
+      "termsPrefix": "Acepto los",
+      "title": "Regístrate"
+    },
+    "googleButton": "Regístrate con Google",
+    "googleSuccessToast": "¡Bienvenido! Tu cuenta está lista.",
+    "heading": "Únete a RecipeShare",
+    "loginLink": "¿Ya tienes cuenta? Inicia sesión",
+    "loginPrompt": "¿Tienes una cuenta?",
+    "orDivider": "o",
+    "panel": {
+      "footer": "Tus recetas, a tu manera.",
+      "headline": "Guarda y comparte tus recetas favoritas",
+      "subheadline": "Descubre, califica y recopila recetas de nuestra comunidad."
+    },
+    "strength": {
+      "fair": "Aceptable",
+      "good": "Buena",
+      "strong": "Fuerte",
+      "weak": "Débil"
+    },
+    "subheading": "Crea tu cuenta gratuita para comenzar a guardar recetas.",
+    "success": {
+      "body": "Revisa tu correo electrónico para verificar tu cuenta y comienza a explorar recetas.",
+      "cta": "Ir a iniciar sesión",
+      "title": "¡Bienvenido a RecipeShare!"
+    },
+    "successToast": "Cuenta creada exitosamente."
+  },
+  "testimonials": {
+    "eyebrow": "Amado por cocineros en todas partes",
+    "heading": "Lo que dice nuestra comunidad"
+  },
+  "featured-recipes": [
+    {
+      "title": "Smoky Harissa Roasted Chicken",
+      "rating": "4.9",
+      "reviews": "214",
+      "time": "45 min",
+      "serves": "4"
+    },
+    {
+      "title": "Brown Butter Banana Bread",
+      "rating": "4.8",
+      "reviews": "187",
+      "time": "65 min",
+      "serves": "8"
+    },
+    {
+      "title": "Crispy Tofu Pad Thai",
+      "rating": "4.7",
+      "reviews": "156",
+      "time": "30 min",
+      "serves": "2"
+    },
+    {
+      "title": "One-Pan Lemon Orzo with Feta & Spinach",
+      "rating": "4.8",
+      "reviews": "132",
+      "time": "25 min",
+      "serves": "3"
+    },
+    {
+      "title": "Miso-Glazed Salmon with Sesame Bok Choy",
+      "rating": "4.9",
+      "reviews": "98",
+      "time": "20 min",
+      "serves": "2"
+    }
+  ],
+  "search-filter": [
+    {
+      "label": "Category",
+      "options": "Breakfast, Lunch, Dinner, Dessert, Snacks, Drinks"
+    },
+    {
+      "label": "Dietary",
+      "options": "Vegetarian, Vegan, Gluten-Free, Dairy-Free, Keto"
+    },
+    {
+      "label": "Cook Time",
+      "options": "Under 15 min, Under 30 min, Under 1 hour, 1 hour+"
+    },
+    {
+      "label": "Difficulty",
+      "options": "Beginner-friendly, Intermediate, Advanced"
+    },
+    {
+      "label": "Top Rated",
+      "options": "Filter to recipes with 4 stars and above"
+    }
+  ],
+  "recipe-grid": [
+    {
+      "title": "Cardamom & Rose Overnight Oats",
+      "author": "Priya Nair",
+      "category": "Breakfast",
+      "rating": "4.6",
+      "reviews": "22"
+    },
+    {
+      "title": "Tuscan White Bean Soup",
+      "author": "Marco Ferretti",
+      "category": "Dinner",
+      "rating": "4.8",
+      "reviews": "41"
+    },
+    {
+      "title": "Jalapeño Cheddar Cornbread",
+      "author": "Keisha Williams",
+      "category": "Snacks",
+      "rating": "4.7",
+      "reviews": "35"
+    },
+    {
+      "title": "Vietnamese Lemongrass Beef Pho",
+      "author": "Linh Tran",
+      "category": "Dinner",
+      "rating": "4.9",
+      "reviews": "67"
+    },
+    {
+      "title": "Tahini Chocolate Chip Cookies",
+      "author": "Sara Okonkwo",
+      "category": "Dessert",
+      "rating": "4.8",
+      "reviews": "53"
+    },
+    {
+      "title": "Shakshuka with Merguez Sausage",
+      "author": "Youssef Amrani",
+      "category": "Breakfast",
+      "rating": "4.7",
+      "reviews": "29"
+    },
+    {
+      "title": "Roasted Cauliflower Tacos with Chipotle Crema",
+      "author": "Elena Ruiz",
+      "category": "Lunch",
+      "rating": "4.6",
+      "reviews": "18"
+    },
+    {
+      "title": "Honey-Garlic Glazed Pork Tenderloin",
+      "author": "James Osei",
+      "category": "Dinner",
+      "rating": "4.8",
+      "reviews": "44"
+    },
+    {
+      "title": "Strawberry Basil Galette",
+      "author": "Camille Dubois",
+      "category": "Dessert",
+      "rating": "4.9",
+      "reviews": "61"
+    }
+  ],
+  "signup-form": [
+    {
+      "label": "Full name",
+      "hint": "How you'll appear to the RecipeShare community"
+    },
+    {
+      "label": "Email address",
+      "hint": "Used to log in and receive recipe updates"
+    },
+    {
+      "label": "Password",
+      "hint": "At least 8 characters, mix of letters and numbers recommended"
+    },
+    {
+      "label": "Confirm password",
+      "hint": "Re-enter your password to make sure it matches"
+    }
+  ],
+  "login-form": [
+    {
+      "label": "Email address",
+      "hint": "The address you registered with"
+    },
+    {
+      "label": "Password",
+      "hint": "At least 8 characters, case-sensitive"
+    },
+    {
+      "label": "Keep me signed in",
+      "hint": "Stay logged in on this device for 30 days"
+    }
+  ],
+  "oauth-options": [
+    {
+      "label": "Continue with Google",
+      "hint": "Uses your existing Google account for one-tap sign-in"
+    }
+  ],
+  "recipe-form": [
+    {
+      "label": "Recipe Title",
+      "hint": "A short, descriptive name (e.g. 'Smoky Roasted Red Pepper Soup')"
+    },
+    {
+      "label": "Description",
+      "hint": "A 2-4 sentence overview of the dish: flavour profile, occasion, and what makes it special"
+    },
+    {
+      "label": "Category",
+      "hint": "Choose one: Breakfast, Lunch, Dinner, Dessert, Snack, Drinks, or Baking"
+    },
+    {
+      "label": "Tags",
+      "hint": "Add up to 8 comma-separated keywords (e.g. vegetarian, one-pot, under 30 minutes, gluten-free)"
+    },
+    {
+      "label": "Prep Time",
+      "hint": "Estimated hands-on preparation time in minutes"
+    },
+    {
+      "label": "Cook Time",
+      "hint": "Estimated active or oven cooking time in minutes"
+    },
+    {
+      "label": "Servings",
+      "hint": "Number of portions the recipe yields"
+    },
+    {
+      "label": "Ingredients",
+      "hint": "List each ingredient on its own line with quantity and unit (e.g. '2 tbsp olive oil')"
+    },
+    {
+      "label": "Instructions",
+      "hint": "Write each step as a numbered action, starting with a verb"
+    },
+    {
+      "label": "Chef's Tip (optional)",
+      "hint": "A short note on substitutions, make-ahead advice, or serving suggestions"
+    }
+  ],
+  "image-upload": [
+    {
+      "text": "Drag and drop your image here, or click to browse your files"
+    },
+    {
+      "text": "Minimum recommended size: 1200 x 800 px for crisp display on all devices"
+    },
+    {
+      "text": "Supported formats: JPG, PNG, WebP — maximum file size 10 MB"
+    },
+    {
+      "text": "A preview of your uploaded photo will appear here before you publish"
+    }
+  ],
+  "submit-actions": [
+    {
+      "label": "Save as Draft",
+      "hint": "Store your progress privately; only you can see it until you publish"
+    },
+    {
+      "label": "Publish Recipe",
+      "hint": "Make your recipe live and visible to the entire RecipeShare community"
+    },
+    {
+      "label": "Cancel",
+      "hint": "Discard unsaved changes and return to your profile"
+    }
+  ]
+}
